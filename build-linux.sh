@@ -62,8 +62,8 @@ cd "$build/vlc-build"
     --enable-chromecast \
     --enable-sout \
     --enable-vlm \
-    --enable-dvdread \
-    --enable-dvdnav \
+    --disable-dvdread \
+    --disable-dvdnav \
     --enable-bluray \
     --enable-vcd \
     --enable-libplacebo \
